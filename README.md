@@ -73,3 +73,12 @@ After upgrading, open **Members > Details** for anyone who joined after January 
 ## Sharing access with others
 
 Right now there is one shared admin login. If you'd like more than one person to have their own separate login (instead of everyone sharing one password), let me know and I can add that.
+
+## Project team
+
+| Name | GitHub | Role |
+|---|---|---|
+| Osei-wusu Jepther | @oseiwusujepther-1 | Project manager |
+| Peprah Aikins | @peprahaikins01 | Lead developer |
+| Hilda Kwakye | @hildakwakye | Tester |
+| Derrick Frimpong | @DerrickFrimpong361 | Documentation lead |
